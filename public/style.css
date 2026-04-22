@@ -1,0 +1,52 @@
+body{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: white;
+    margin-top: 25px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer; 
+}
+
+.file-upload{
+    text-align:center;
+}
+.custom-btn{
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 15px;
+    background-color: black;
+    color:white;
+   
+    border-radius:5px; 
+    cursor:pointer; 
+}
+
+#fileInput{
+    display:none;
+}
+
+.progress-container{
+    height: 20px;
+    width:300px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+.progress-bar{
+    height:100%;
+    width:0%;
+    background-color: green;
+    transition: width 1.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCX TO PDF CONVERTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Docx To PDF Converter</h1>
+
+    <h3>Upload Docx File</h3>
+    <!-- action= /upload : when i will click button send data to /upload route to server
+          method="POST" : used for sending data (file uploads work only with POST)
+          enctype="multipart/form-data": tells browser that we are sending files not normal text 
+      -->
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+       
+        <!-- adding file input button  -->
+        <div class="file-upload">
+            <label for="fileInput" class="custom-btn">Choose Docx file</label>
+            <input type="file" id="fileInput" name="file" accept=".docx" required>
+            <p id="fileName">No file choosen </p>
+            <p id="errMsg"></p>
+        </div>
+
+        <!-- adding progress bar & showing %age inside progress bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar">
+                <span id="progressText">0%</span> 
+            </div>  
+        </div>
+        
+        <br> <br> <br> <br>
+
+        <button type="submit">Convert to PDF</button> 
+    </form>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
