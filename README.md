@@ -13,13 +13,14 @@ A simple web application that allows users to convert DOCX files into PDF format
 - Other Tools: (Add if using any like Multer, LibreOffice, etc.)
 
 ## Project Structure
+```
 /docx-to-pdf/
 │── /public      # static files
 │── /routes      # Express routes
 │── /views       # Templates
 │── app.js       # Main server file
 │── package.json # Dependencies
-
+```
 ## Installation & setup
 1. Clone the repository
 ```bash
