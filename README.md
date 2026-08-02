@@ -10,7 +10,7 @@ A simple web application that allows users to convert DOCX files into PDF format
 ## Tech Stack
 - Frontend: HTML, CSS, JavaScript
 - Backend: Node.js, Express.js
-- Other Tools: (Add if using any like Multer, LibreOffice, etc.)
+  
 
 ## Project Structure
 ```
