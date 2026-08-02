@@ -43,8 +43,6 @@ http://localhost:8080
 2. Click on convert button
 3. Download the converted PDF file
 
-## Project Status
-This project is currently under development. More features will be added soon.
 
 ## Future Improvements
 - Add drag & drop file upload
@@ -52,9 +50,6 @@ This project is currently under development. More features will be added soon.
 - Improve UI/UX
 - Add authentication system
 - Integrate payment gateway (Razorpay)
-
-## Screenshots
-(add screenshots here)
 
 ## Author
 Shubham Jain
